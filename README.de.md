@@ -2,8 +2,7 @@
 
 # KLUNKI Studio
 
-<!-- images/klunki-studio.png -->
-<p align="center"><em>Hier folgt ein Screenshot von KLUNKI Studio.</em></p>
+<p align="center"><img src="images/klunki-hybrid.png" alt="KLUNKI Studio mit Entwickler, Prüfer und Tester im Hybrid Agent Team" width="100%"></p>
 
 [English](README.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
@@ -19,6 +18,7 @@ KLUNKI Studio öffnet eine lokale Arbeitsoberfläche für Codex und Gemini im Br
 
 - **Chat** mit Codex oder Gemini. Verfolgen Sie Antworten in Echtzeit, hängen Sie unterstützte Bilder an und stoppen Sie laufende Aufgaben. Jeder Anbieter hat einen eigenen Verlauf.
 - **Hybrid Agent Team** für gemeinsame Prüfungen. Wählen Sie für Entwicklung, Review und Test jeweils einen Anbieter. Prüfen Sie die Freigabe zur Weitergabe von Texten. Der Abschlussbericht vergleicht die Empfehlungen.
+- **LaTeX** funktioniert in Codex, Gemini und Hybrid Agent Team. Verwenden Sie `$x^2$` oder `\(x^2\)` im Satz und `$$\frac{a}{b}$$` oder `\[x^2\]` in einer eigenen Zeile. Studio lädt KaTeX und die Schriften lokal. Die Sprache der Oberfläche bestimmt die Sprache der Rollenanweisungen und des Abschlussberichts für neue Hybrid-Aufgaben.
 - **Nutzung** im Blick behalten. Studio zeigt Antwortzeiten, verfügbare Modellinformationen und die Limits der Anbieter getrennt an. Es gibt drei Chatbreiten, zwei Farbschemata und eine deutsche, englische oder russische Oberfläche.
 
 ## Voraussetzungen

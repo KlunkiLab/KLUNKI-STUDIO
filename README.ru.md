@@ -2,11 +2,18 @@
 
 # KLUNKI Studio
 
+<!-- images/klunki-studio.png -->
+<p align="center"><em>Здесь будет скриншот интерфейса KLUNKI Studio.</em></p>
+
 [English](README.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 **v0.9-beta** · Windows x64 · Закрытый предварительный просмотр
 
+**[Windows Setup.exe](https://github.com/KlunkiLab/KLUNKI-STUDIO/releases/download/v0.9-beta/KLUNKI_STUDIO_V0.9_BETA_Setup.exe)** · **[Portable ZIP](https://github.com/KlunkiLab/KLUNKI-STUDIO/releases/download/v0.9-beta/KLUNKI_STUDIO_V0.9_BETA.zip)** · **[SHA-256](https://github.com/KlunkiLab/KLUNKI-STUDIO/releases/download/v0.9-beta/SHA256SUMS.txt)**
+
 KLUNKI Studio открывает локальный интерфейс Codex и Gemini в браузере. Можно задать вопрос одному провайдеру или поручить трём участникам команды проверить идею до внесения изменений в проект.
+
+> KLUNKI Studio — независимый проект, официально не связанный с OpenAI или Google.
 
 ## Возможности
 
